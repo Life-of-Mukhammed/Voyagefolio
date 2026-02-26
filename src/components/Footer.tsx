@@ -12,7 +12,7 @@ export function Footer() {
           <div className="p-1.5 bg-primary rounded-lg text-white">
             <Compass size={20} />
           </div>
-          <span className="font-headline font-bold text-xl tracking-tight text-white">Voyagefolio</span>
+          <span className="font-headline font-bold text-xl tracking-tight text-white">Portfolio</span>
         </div>
         
         <div className="flex flex-col items-center md:items-start gap-1">

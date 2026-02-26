@@ -36,7 +36,7 @@ export function Navbar() {
             <Compass size={24} />
           </div>
           <span className="font-headline font-bold text-xl tracking-tighter">
-            Voyagefolio
+            Portfolio
           </span>
         </a>
 
