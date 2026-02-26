@@ -1,14 +1,12 @@
 "use client";
 
-import { Mail, MapPin, Send, Instagram, Linkedin, Facebook } from "lucide-react";
+import { Mail, MapPin, Send, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
 const socialLinks = [
   { icon: Instagram, href: "https://www.instagram.com/samandar.syf?igsh=MW9lcXk5YWxlZG41" },
-  { icon: Linkedin, href: "#" },
-  { icon: Facebook, href: "#" },
 ];
 
 export function Contact() {
