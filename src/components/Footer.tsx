@@ -1,6 +1,6 @@
 "use client";
 
-import { Compass } from "lucide-react";
+import { Compass, Instagram } from "lucide-react";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -15,9 +15,22 @@ export function Footer() {
           <span className="font-headline font-bold text-lg">Voyagefolio</span>
         </div>
         
-        <p className="text-muted-foreground text-sm">
-          &copy; {year} Samandar Sayfiyev. All rights reserved. Designed for international excellence.
-        </p>
+        <div className="flex flex-col items-center md:items-start gap-1">
+          <p className="text-muted-foreground text-sm">
+            &copy; {year} Samandar Sayfiyev. All rights reserved.
+          </p>
+          <p className="text-xs text-muted-foreground">
+            Created by{" "}
+            <a 
+              href="https://www.instagram.com/life_of_mukhammed" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-primary font-semibold hover:underline inline-flex items-center gap-1"
+            >
+              Mukhammadzokhid <Instagram size={12} />
+            </a>
+          </p>
+        </div>
         
         <div className="flex gap-8 text-sm font-medium">
           <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
