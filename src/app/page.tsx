@@ -7,7 +7,6 @@ import { Education } from "@/components/Education";
 import { Languages } from "@/components/Languages";
 import { Goals } from "@/components/Goals";
 import { Contact } from "@/components/Contact";
-import { AIInsights } from "@/components/AIInsights";
 import { Footer } from "@/components/Footer";
 
 export default function Home() {
@@ -20,7 +19,6 @@ export default function Home() {
       <Projects />
       <Education />
       <Languages />
-      <AIInsights />
       <Goals />
       <Contact />
       <Footer />
