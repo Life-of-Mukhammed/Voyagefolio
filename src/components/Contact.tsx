@@ -5,6 +5,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
+const socialLinks = [
+  { icon: Instagram, href: "https://www.instagram.com/samandar.syf?igsh=MW9lcXk5YWxlZG41" },
+  { icon: Linkedin, href: "#" },
+  { icon: Facebook, href: "#" },
+];
+
 export function Contact() {
   return (
     <section id="contact" className="py-24 px-6 bg-background">
@@ -35,13 +41,15 @@ export function Contact() {
           <div className="space-y-6">
             <h3 className="text-xl font-bold">Follow My Journey</h3>
             <div className="flex gap-4">
-              {[Instagram, Linkedin, Facebook].map((Icon, idx) => (
+              {socialLinks.map((social, idx) => (
                 <a 
                   key={idx} 
-                  href="#" 
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-14 h-14 rounded-2xl bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary hover:shadow-lg transition-all"
                 >
-                  <Icon size={28} />
+                  <social.icon size={28} />
                 </a>
               ))}
             </div>
