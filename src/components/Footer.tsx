@@ -16,9 +16,6 @@ export function Footer() {
         </div>
         
         <div className="flex flex-col items-center md:items-start gap-1">
-          <p className="text-zinc-400 text-sm">
-            &copy; {year} Samandar Sayfiyev. All rights reserved.
-          </p>
           <p className="text-xs text-zinc-500">
             creased by{" "}
             <a 
